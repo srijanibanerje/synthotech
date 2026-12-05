@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <title>Synthosphere Technologies Pvt. Ltd. | Web Development, Apps &amp; Digital Solutions</title>
+  <title>Synthosphere Technologies Private Limited</title>
   <meta name="description" content="Synthosphere Technologies Pvt. Ltd. offers website development, application development, graphic designing, video editing, and social media marketing services in Kolkata, India.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Synthosphere Technologies Pvt. Ltd. | Digital Solutions in Kolkata">
@@ -27,15 +27,90 @@
  </head>
  <body data-template-id="__page-root" class="w-full" style="background: rgb(255, 255, 255);">
   <header class="sticky top-0 z-40 w-full border-b border-blue-50 bg-white/95 backdrop-blur-xl">
-   <div class="shell flex min-h-[78px] items-center justify-between gap-5"><a href="#home" class="brand flex items-center gap-3 no-underline" aria-label="Synthosphere Technologies, home"> <span class="grid h-10 w-10 place-items-center rounded-xl bg-[#1769ff] text-white font-extrabold" aria-hidden="true">S</span> <span data-template-id="brand-name" class="canva-text max-w-[180px] text-[#102a56] font-extrabold leading-tight" style="color: rgb(16, 42, 86); font-weight: 800; font-style: normal; font-size: 16px;">SYNTHOSPHERE TECHNOLOGIES</span> </a>
-    <nav class="desktop-nav flex items-center gap-5 lg:gap-7 text-[13px] font-bold text-[#34445d]" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#team">Our Team</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact Us</a>
-    </nav><a data-template-id="nav-cta" href="#contact" class="canva-button primary-btn hidden lg:inline-flex text-sm" style="background: rgb(23, 105, 255); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Get a Free Consultation</a> <button id="menu-toggle" type="button" class="rounded-lg p-2 text-[#102a56]" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-nav"><i data-lucide="menu"></i></button>
-   </div>
-   <nav id="mobile-nav" hidden="" class="shell border-t border-blue-50 py-4 md:hidden" aria-label="Mobile navigation">
-    <div class="flex flex-col gap-1 font-semibold"><a class="rounded-lg p-3 hover:bg-blue-50" href="#home">Home</a><a class="rounded-lg p-3 hover:bg-blue-50" href="#about">About Us</a><a class="rounded-lg p-3 hover:bg-blue-50" href="#services">Our Services</a><a class="rounded-lg p-3 hover:bg-blue-50" href="#team">Our Team</a><a class="rounded-lg p-3 hover:bg-blue-50" href="#portfolio">Portfolio</a><a class="rounded-lg p-3 hover:bg-blue-50" href="#contact">Contact Us</a> <a data-template-id="mobile-cta" class="canva-button primary-btn mt-2" href="#contact" style="background: rgb(23, 105, 255); color: rgb(255, 255, 255); font-weight: 700; font-style: normal; font-size: 16px;">Get a Free Consultation</a>
+
+  <div class="shell flex min-h-[78px] items-center justify-between gap-4">
+
+    <!-- Logo -->
+    <a href="#home"
+       class="brand flex shrink-0 items-center no-underline"
+       aria-label="Synthosphere Technologies, home">
+
+      <img
+        src="../logo.png"
+        alt="Synthosphere Technologies Logo"
+        class=" w-auto max-w-[150px] sm:max-w-[190px] object-contain"
+        style="height: 8 rem !important;"
+      />
+
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="desktop-nav hidden md:flex items-center gap-4 lg:gap-6 xl:gap-7 text-[13px] lg:text-sm font-bold text-[#34445d]"
+         aria-label="Main navigation">
+
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#services">Our Services</a>
+      <a href="#team">Our Team</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact Us</a>
+
+    </nav>
+
+    <!-- Desktop CTA -->
+    <a href="#contact"
+       class="hidden lg:inline-flex shrink-0 items-center justify-center rounded-lg px-4 py-3 text-sm font-bold text-white"
+       style="background: rgb(23, 105, 255);">
+
+      Get a Free Consultation
+
+    </a>
+
+    <!-- Mobile Menu Button -->
+    <button
+      id="menu-toggle"
+      type="button"
+      class="md:hidden rounded-lg p-2 text-[#102a56] hover:bg-blue-50"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="mobile-nav">
+
+      <i data-lucide="menu"></i>
+
+    </button>
+
+  </div>
+
+  <!-- Mobile Navigation -->
+  <nav
+    id="mobile-nav"
+    hidden
+    class="shell border-t border-blue-50 py-3 md:hidden"
+    aria-label="Mobile navigation">
+
+    <div class="flex flex-col gap-1 font-semibold text-[#34445d]">
+
+      <a class="rounded-lg p-3 hover:bg-blue-50" href="#home">Home</a>
+      <a class="rounded-lg p-3 hover:bg-blue-50" href="#about">About Us</a>
+      <a class="rounded-lg p-3 hover:bg-blue-50" href="#services">Our Services</a>
+      <a class="rounded-lg p-3 hover:bg-blue-50" href="#team">Our Team</a>
+      <a class="rounded-lg p-3 hover:bg-blue-50" href="#portfolio">Portfolio</a>
+      <a class="rounded-lg p-3 hover:bg-blue-50" href="#contact">Contact Us</a>
+
+      <a
+        href="#contact"
+        class="mt-2 rounded-lg px-4 py-3 text-center font-bold text-white"
+        style="background: rgb(23, 105, 255);">
+
+        Get a Free Consultation
+
+      </a>
+
     </div>
-   </nav>
-  </header>
+
+  </nav>
+
+</header>
   <main>
    <section id="home" class="hero-glow w-full overflow-hidden">
     <div class="shell grid items-center gap-12 py-20 lg:grid-cols-[1.05fr_.95fr] lg:py-28">
@@ -141,6 +216,7 @@
         <li>YouTube Video Editing</li>
         <li>Event &amp; Presentation Videos</li>
        </ul>
+       
       </article>
       <article id="social-media-marketing" class="soft-card p-7">
        <div class="icon-box">
@@ -160,6 +236,7 @@
      </div>
     </div>
    </section>
+   
    <section class="section-space">
     <div class="shell">
      <p data-template-id="why-kicker" class="canva-text eyebrow mb-4" style="color: rgb(23, 105, 255); font-weight: 400; font-style: normal; font-size: 16px;">THE SYNTHOSPHERE DIFFERENCE</p>
@@ -206,35 +283,40 @@
        <img data-template-id="project1-image" class="canva-image aspect-[16/10] w-full object-cover" loading="lazy" src="https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Sample website design displayed on a desk">
        <div class="p-6">
         <p data-template-id="project1-type" class="canva-text eyebrow" style="color: rgb(23, 105, 255); font-weight: 400; font-style: normal; font-size: 16px;">WEBSITES · SAMPLE</p>
-        <h3 data-template-id="project1-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Modern Corporate Website Concept</h3><button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button>
+        <h3 data-template-id="project1-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Modern Corporate Website Concept</h3>
+        <!-- <button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button> -->
        </div>
       </article>
       <article class="project-card soft-card overflow-hidden" data-category="applications">
        <img data-template-id="project2-image" class="canva-image aspect-[16/10] w-full object-cover" loading="lazy" src="https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Mobile device representing a sample application concept">
        <div class="p-6">
         <p data-template-id="project2-type" class="canva-text eyebrow" style="color: rgb(23, 105, 255); font-weight: 400; font-style: normal; font-size: 16px;">APPLICATIONS · SAMPLE</p>
-        <h3 data-template-id="project2-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Connected App Experience Concept</h3><button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button>
+        <h3 data-template-id="project2-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Connected App Experience Concept</h3>
+        <!-- <button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button> -->
        </div>
       </article>
       <article class="project-card soft-card overflow-hidden" data-category="graphics">
        <img data-template-id="project3-image" class="canva-image aspect-[16/10] w-full object-cover" loading="lazy" src="https://images.pexels.com/photos/326502/pexels-photo-326502.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Creative desk representing a sample visual identity project">
        <div class="p-6">
         <p data-template-id="project3-type" class="canva-text eyebrow" style="color: rgb(23, 105, 255); font-weight: 400; font-style: normal; font-size: 16px;">GRAPHICS DESIGN · SAMPLE</p>
-        <h3 data-template-id="project3-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Distinctive Brand Identity Concept</h3><button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button>
+        <h3 data-template-id="project3-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Distinctive Brand Identity Concept</h3>
+        <!-- <button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button> -->
        </div>
       </article>
       <article class="project-card soft-card overflow-hidden" data-category="video">
        <img data-template-id="project4-image" class="canva-image aspect-[16/10] w-full object-cover" loading="lazy" src="https://images.pexels.com/photos/2510428/pexels-photo-2510428.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Video production workspace representing a sample editing project">
        <div class="p-6">
         <p data-template-id="project4-type" class="canva-text eyebrow" style="color: rgb(23, 105, 255); font-weight: 400; font-style: normal; font-size: 16px;">VIDEO EDITING · SAMPLE</p>
-        <h3 data-template-id="project4-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Visual Storytelling Concept</h3><button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button>
+        <h3 data-template-id="project4-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Visual Storytelling Concept</h3>
+        <!-- <button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button> -->
        </div>
       </article>
       <article class="project-card soft-card overflow-hidden" data-category="marketing">
        <img data-template-id="project5-image" class="canva-image aspect-[16/10] w-full object-cover" loading="lazy" src="https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Analytics screen representing a sample digital marketing campaign">
        <div class="p-6">
         <p data-template-id="project5-type" class="canva-text eyebrow" style="color: rgb(23, 105, 255); font-weight: 400; font-style: normal; font-size: 16px;">DIGITAL MARKETING · SAMPLE</p>
-        <h3 data-template-id="project5-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Growth Campaign Concept</h3><button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button>
+        <h3 data-template-id="project5-title" class="canva-text mt-2 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Growth Campaign Concept</h3>
+        <!-- <button type="button" class="preview-link mt-5 flex items-center gap-2 font-bold text-[#1769ff]">View Project <i data-lucide="arrow-up-right" class="h-4 w-4"></i></button> -->
        </div>
       </article>
      </div>
@@ -245,24 +327,44 @@
      <p data-template-id="team-kicker" class="canva-text eyebrow mb-4" style="color: rgb(23, 105, 255); font-weight: 400; font-style: normal; font-size: 16px;">THE PEOPLE BEHIND THE VISION</p>
      <h2 data-template-id="team-title" class="canva-text text-[#102a56] font-extrabold" style="color: rgb(16, 42, 86); font-weight: 800; font-style: normal; font-size: 24px;">Meet Our Leadership</h2>
      <p data-template-id="team-subtitle" class="canva-text muted mt-4" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Driven by vision, powered by innovation.</p>
-     <div class="mt-12 grid gap-6 md:grid-cols-3">
+     <div class="mt-12 grid gap-2 md:grid-cols-6">
       <article class="soft-card p-8">
-       <img data-template-id="team1-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400" alt="Stock portrait placeholder for Mr. Kesto Das; not an actual photograph">
+       <img data-template-id="team1-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="../about7.png" alt="Stock portrait placeholder for Mr. Kesto Das; not an actual photograph">
        <h3 data-template-id="team1-name" class="canva-text mt-7 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Mr. Kesto Das</h3>
-       <p data-template-id="team1-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Founder &amp; CEO</p><span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span>
+       <p data-template-id="team1-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Founder &amp; CEO</p>
+       <!-- <span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span> -->
       </article>
       <article class="soft-card p-8">
-       <img data-template-id="team2-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400" alt="Stock portrait placeholder for Mr. Dipan Das; not an actual photograph">
+       <img data-template-id="team2-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="../about5.png" alt="Stock portrait placeholder for Mr. Dipan Das; not an actual photograph">
        <h3 data-template-id="team2-name" class="canva-text mt-7 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Mr. Dipan Das</h3>
-       <p data-template-id="team2-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Co-Founder &amp; COO</p><span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span>
+       <p data-template-id="team2-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Co-Founder &amp; COO</p>
+       <!-- <span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span> -->
       </article>
       <article class="soft-card p-8">
-       <img data-template-id="team3-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="https://images.pexels.com/photos/3778876/pexels-photo-3778876.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=400" alt="Stock portrait placeholder for Mr. Kushal Saha; not an actual photograph">
+       <img data-template-id="team3-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="../about6.png" alt="Stock portrait placeholder for Mr. Kushal Saha; not an actual photograph">
        <h3 data-template-id="team3-name" class="canva-text mt-7 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Mr. Kushal Saha</h3>
-       <p data-template-id="team3-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Co-Founder &amp; CFO</p><span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span>
+       <p data-template-id="team3-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Co-Founder &amp; CFO</p>
+       <!-- <span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span> -->
+      </article>
+      <article class="soft-card p-8">
+       <img data-template-id="team1-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="../about8.png" alt="Stock portrait placeholder for Mr. Aritra Kundu; not an actual photograph">
+       <h3 data-template-id="team1-name" class="canva-text mt-7 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Mr. Aritra Kundu</h3>
+       <p data-template-id="team1-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">CDO</p>
+       <!-- <span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span> -->
+      </article>
+      <article class="soft-card p-8">
+       <img data-template-id="team1-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="../about1.jpg" alt="Stock portrait placeholder for Mr. Kesto Das; not an actual photograph">
+       <h3 data-template-id="team1-name" class="canva-text mt-7 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Mr. Kalyan Das</h3>
+       <p data-template-id="team1-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Head Graphics designer</p>
+       <!-- <span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span> -->
+      </article>
+       <article class="soft-card p-8">
+       <img data-template-id="team1-image" class="canva-image mx-auto h-32 w-32 rounded-full object-cover ring-8 ring-[#f3f8ff]" loading="lazy" src="../about4.jpg" alt="Stock portrait placeholder for miss Srijani Banerjee; not an actual photograph">
+       <h3 data-template-id="team1-name" class="canva-text mt-7 font-bold text-[#102a56]" style="color: rgb(16, 42, 86); font-weight: 400; font-style: normal; font-size: 19px;">Ms.Srijani Banerjee</h3>
+       <p data-template-id="team1-role" class="canva-text muted mt-2" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">IT Head</p>
+       <!-- <span class="mx-auto mt-5 grid h-9 w-9 place-items-center rounded-full bg-[#edf5ff] text-[#1769ff]" title="LinkedIn profile link not yet provided" aria-label="LinkedIn profile link not yet provided"><i data-lucide="linkedin" class="h-4 w-4"></i></span> -->
       </article>
      </div>
-     <p data-template-id="team-photo-note" class="canva-text muted mt-6 text-sm" style="color: rgb(100, 116, 139); font-weight: 400; font-style: normal; font-size: 16px;">Portraits are illustrative placeholders, not photographs of the named leaders.</p>
     </div>
    </section>
    <section class="section-space bg-[#f3f8ff]">
@@ -459,6 +561,62 @@
         finally{submit.disabled=false}
       });
     });
+   
+document.addEventListener("DOMContentLoaded", function () {
+
+  const menuToggle = document.getElementById("menu-toggle");
+  const mobileNav = document.getElementById("mobile-nav");
+
+  if (!menuToggle || !mobileNav) return;
+
+  menuToggle.addEventListener("click", function () {
+
+    const isOpen = !mobileNav.hidden;
+
+    mobileNav.hidden = isOpen;
+
+    menuToggle.setAttribute(
+      "aria-expanded",
+      String(!isOpen)
+    );
+
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Open navigation" : "Close navigation"
+    );
+
+    menuToggle.innerHTML = isOpen
+      ? '<i data-lucide="menu"></i>'
+      : '<i data-lucide="x"></i>';
+
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+  });
+
+  // Close menu after clicking any link
+  mobileNav.querySelectorAll("a").forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+      mobileNav.hidden = true;
+
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+
+      menuToggle.innerHTML = '<i data-lucide="menu"></i>';
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+    });
+
+  });
+
+});
+
   </script>
  
 </body></html>
